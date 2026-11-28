@@ -4,6 +4,8 @@
 
 The project focuses on performance, a minimal runtime, and a compact executable without relying on large external libraries.
 
+# PLEASE GET OFFSETS.HPP FROM https://offsets.imtheo.lol/ AND PUT IT IN ROOT FOLDER
+
 ## Features
 
 - Lightweight native Windows executable
